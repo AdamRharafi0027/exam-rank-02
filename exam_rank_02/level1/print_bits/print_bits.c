@@ -13,9 +13,9 @@ void	print_bits(unsigned char octet)
 	}
 }
 
-// // #include <stdio.h>
+#include <stdio.h>
 
-// int main()
-// {
-// 	print_bits(2);
-// }
+int main()
+{
+	print_bits(2);
+}
